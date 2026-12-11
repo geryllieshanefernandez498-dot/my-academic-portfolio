@@ -1,0 +1,114 @@
+/* GENERAL DESIGN */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #243b80, #5278c8);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin: 5px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #182957;
+    text-align: center;
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #a9c8ff;
+}
+
+/* SECTIONS */
+section {
+    background-color: white;
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+section h2 {
+    color: #243b80;
+    border-bottom: 2px solid #dce6fa;
+    padding-bottom: 10px;
+}
+
+/* CARDS */
+.card {
+    background-color: #f0f4fc;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 5px solid #5278c8;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #243b80;
+}
+
+/* SKILLS */
+li {
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #182957;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 22px;
+    }
+}
+Compose
+Write to Geryllie Shane Fernandez
